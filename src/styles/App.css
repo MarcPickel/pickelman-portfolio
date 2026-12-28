@@ -1,0 +1,94 @@
+/* Normalizing Styles */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Set full-screen minimum height without locking scroll */
+body {
+  min-height: 100dvh;
+  /* Fallback for older browsers */
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 4. Keep media responsive within their containers */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* App Styles */
+
+.app {
+  padding: 20px 40px;
+  background: linear-gradient(#0f1623 13%, #181e34 58%);
+  color: #fff;
+}
+
+.app__link {
+  color: white;
+  text-decoration: none;
+}
+
+/* Header Styles */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header__logo {
+  margin: 0;
+  font-size: 2rem;
+}
+
+/* Nav Styles */
+
+.nav {
+  display: flex;
+  align-items: end;
+  gap: 8px;
+}
+
+.nav__button {
+  padding: 8px 12px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.2rem;
+  transition:
+    background-color 0.2s ease-in-out,
+    border-radius 0.2s ease-in-out;
+}
+
+.nav__button_active {
+  background-color: #932c43;
+  border-radius: 8px;
+}
+
+.nav__button:hover {
+  background-color: #932c423c;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Footer Styles */
+
+.footer__copyright {
+  margin: 0;
+}
