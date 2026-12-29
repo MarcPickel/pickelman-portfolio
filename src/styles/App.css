@@ -1,3 +1,8 @@
+@font-face {
+  src: url("../vendors/fonts/Poppins-Regular.ttf");
+  font-family: "Poppins";
+}
+
 /* Normalizing Styles */
 
 *,
@@ -32,17 +37,17 @@ svg {
   height: auto;
 }
 
+.link {
+  text-decoration: none;
+}
+
 /* App Styles */
 
 .app {
   padding: 20px 40px;
   background: linear-gradient(#0f1623 13%, #181e34 58%);
   color: #fff;
-}
-
-.app__link {
-  color: white;
-  text-decoration: none;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
 }
 
 /* Header Styles */
@@ -55,6 +60,10 @@ svg {
 .header__logo {
   margin: 0;
   font-size: 2rem;
+}
+
+.header__link {
+  color: white;
 }
 
 /* Nav Styles */

@@ -1,0 +1,91 @@
+/* Main Styles */
+
+.main {
+  margin: 7rem 20rem 7rem 30rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.main__section_colonnade {
+  display: flex;
+}
+
+.main__h1 {
+  margin: 0 0 50px;
+  font-size: 3rem;
+  font-weight: 300;
+}
+
+.main__container {
+  margin: 0 0 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 4rem;
+}
+
+.main__container_rel {
+  position: relative;
+  display: grid;
+  align-items: center;
+  width: 300px;
+}
+
+.main__text_row {
+  width: 32rem;
+  display: flex;
+  transform: translateX(-30px);
+}
+
+.main__dash {
+  margin: 0;
+  color: #467fa8;
+  font-size: 2rem;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.main__text {
+  margin: 0;
+  font-size: 2rem;
+  color: #467fa8;
+  transition: transform 0.3s ease-in-out;
+}
+
+.main__image {
+  position: absolute;
+  width: 100%;
+  opacity: 0;
+  transition:
+    opacity 0.3s ease-in-out,
+    transform 0.3s ease-in-out;
+  grid-area: 1 / 1;
+  border-radius: 8px;
+}
+
+.main__text:hover {
+  transform: translateX(30px);
+}
+
+.main__text_row:hover .main__dash {
+  opacity: 1;
+}
+
+.main__section_colonnade:has(.main__text[id="1"]:hover) .main__image[id="1"],
+.main__section_colonnade:has(.main__text[id="2"]:hover) .main__image[id="2"],
+.main__section_colonnade:has(.main__text[id="3"]:hover) .main__image[id="3"],
+.main__section_colonnade:has(.main__text[id="4"]:hover) .main__image[id="4"] {
+  opacity: 1;
+  transform: translateX(30px);
+}
+
+.main__h2 {
+  margin: 0 0 2rem;
+  font-weight: 400;
+  font-size: 2rem;
+}
+
+.main__h2_grand {
+  font-size: 2.5rem;
+}
