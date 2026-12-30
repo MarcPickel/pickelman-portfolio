@@ -75,7 +75,13 @@
 .main__section_colonnade:has(.main__text[id="1"]:hover) .main__image[id="1"],
 .main__section_colonnade:has(.main__text[id="2"]:hover) .main__image[id="2"],
 .main__section_colonnade:has(.main__text[id="3"]:hover) .main__image[id="3"],
-.main__section_colonnade:has(.main__text[id="4"]:hover) .main__image[id="4"] {
+.main__section_colonnade:has(.main__text[id="4"]:hover) .main__image[id="4"],
+.main__section_colonnade:has(.main__text[id="5"]:hover) .main__image[id="5"],
+.main__section_colonnade:has(.main__text[id="6"]:hover) .main__image[id="6"],
+.main__section_colonnade:has(.main__text[id="7"]:hover) .main__image[id="7"],
+.main__section_colonnade:has(.main__text[id="8"]:hover) .main__image[id="8"],
+.main__section_colonnade:has(.main__text[id="9"]:hover) .main__image[id="9"],
+.main__section_colonnade:has(.main__text[id="10"]:hover) .main__image[id="10"] {
   opacity: 1;
   transform: translateX(30px);
 }
