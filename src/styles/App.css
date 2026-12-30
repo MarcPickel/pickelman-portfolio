@@ -98,6 +98,50 @@ svg {
 
 /* Footer Styles */
 
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+.footer__logo {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 300;
+  color: #fff;
+}
+
+.footer__link {
+  color: #fff;
+}
+
+.footer__social-container {
+  display: flex;
+  gap: 5rem;
+}
+
+.footer__row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.footer__column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer__icon {
+  width: 40px;
+}
+
+.footer__text {
+  margin: 4px 0 0;
+  font-size: 1.2rem;
+}
+
 .footer__copyright {
   margin: 0;
 }
