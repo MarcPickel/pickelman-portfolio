@@ -3,6 +3,28 @@
   font-family: "Poppins";
 }
 
+@keyframes jig {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  20% {
+    transform: translateY(-3px) rotate(0deg);
+  }
+  35% {
+    transform: translateY(-6px) rotate(8deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(-8deg);
+  }
+  65% {
+    transform: translateY(-6px) rotate(5deg);
+  }
+  80% {
+    transform: translateY(-3px) rotate(-3deg);
+  }
+}
+
 /* Normalizing Styles */
 
 *,
@@ -114,6 +136,11 @@ svg {
 
 .footer__link {
   color: #fff;
+  transition: color 0.2s ease-in-out;
+}
+
+.footer__link:hover {
+  color: #932c43;
 }
 
 .footer__social-container {
@@ -135,6 +162,15 @@ svg {
 
 .footer__icon {
   width: 40px;
+}
+
+.footer__social-icon:hover {
+  animation: jig 0.6s ease-in-out;
+}
+
+.footer__column:has(.footer__text[id="encyclical"]:hover)
+  .footer__icon[id="pope"] {
+  animation: jig 0.6s ease-in-out;
 }
 
 .footer__text {

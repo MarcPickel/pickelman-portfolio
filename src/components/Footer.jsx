@@ -52,9 +52,11 @@ function Footer() {
       </div>
       <Nav />
       <div className="footer__column">
-        <GiPopeCrown className="footer__icon" />
+        <GiPopeCrown className="footer__icon" id="pope" />
         <a className="footer__link link" href="">
-          <p className="footer__text">Magnifica Humanitas</p>
+          <p className="footer__text" id="encyclical">
+            Magnifica Humanitas
+          </p>
         </a>
       </div>
       <p className="footer__copyright">2026 Copyright Marc Pickelman</p>
