@@ -1,0 +1,27 @@
+.page {
+  margin: 7rem 20rem 7rem 30rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.page__h1 {
+}
+
+.page__h2 {
+}
+
+.page__section_colonnade {
+  display: flex;
+}
+
+.page__container {
+}
+
+.page__date {
+}
+
+.page__text {
+}
+
+.page__image {
+}

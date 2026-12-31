@@ -5,6 +5,8 @@ import { Routes, Route } from "react-router";
 import Header from "./components/Header.jsx";
 import Main from "./components/Main.jsx";
 
+import FullStack from "./projects/FullStack.jsx";
+
 import Footer from "./components/Footer.jsx";
 
 function App() {
@@ -14,11 +16,11 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Main />} />
-        {/* Main */}
-        {/* Full-stack */}
-        {/* SEO */}
-        {/* Web Analytics */}
-        {/* Social Media */}
+        <Route path="/full-stack" element={<FullStack />} />
+        {/*<Route path="/" element={<SEO />} />
+        <Route path="/" element={<Analytics />} />
+        <Route path="/" element={<Social />} />
+        */}
       </Routes>
 
       <Footer />

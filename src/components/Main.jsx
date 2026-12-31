@@ -25,7 +25,7 @@ function Main() {
         <div className="main__container">
           <span className="main__text_row">
             <p className="main__dash">&mdash;</p>
-            <NavLink to="/web-dev" className="link">
+            <NavLink to="/full-stack" className="link">
               <p className="main__text" id="1">
                 Full-Stack Software Engineer
               </p>
